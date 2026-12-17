@@ -16,6 +16,13 @@ A lightweight, single-file C++20 / Win32 / Direct2D control panel for the **M-Au
 
 ![Full Panel Wide](screenshots/full%20wide.png)
 
+## Download
+
+- **Prerequisite:** Official **M-Audio M-Track 2X2 Windows driver (v1.0.13)** installed.
+- Download `MTrackPanel.exe` from the [Latest Release](https://github.com/jorgelmejia/MTrack2X2-Panel/releases/latest).
+
+> **Note:** Because `MTrackPanel.exe` is unsigned, Windows SmartScreen may show **"Windows protected your PC"** on first launch. Click **More info** -> **Run anyway** to proceed.
+
 ## Features
 
 - **30 Hz dBFS Peak Meters** — Real-time input/output metering on a `-60` to `0 dB` scale with peak-hold ticks and clickable latching clip LEDs (`>= -0.3 dBFS`).
