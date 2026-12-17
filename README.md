@@ -2,6 +2,20 @@
 
 A lightweight, single-file C++20 / Win32 / Direct2D control panel for the **M-Audio M-Track 2X2** audio interface on Windows 11. It communicates directly with the official driver over Kernel Streaming (`IOCTL_KS_PROPERTY`) with zero external runtime dependencies.
 
+## Screenshots
+
+### Full Panel
+
+![Full Panel](screenshots/full.png)
+
+### MINI Mode
+
+![MINI Mode](screenshots/mini.png)
+
+### Full View (Wide)
+
+![Full Panel Wide](screenshots/full%20wide.png)
+
 ## Features
 
 - **30 Hz dBFS Peak Meters** — Real-time input/output metering on a `-60` to `0 dB` scale with peak-hold ticks and clickable latching clip LEDs (`>= -0.3 dBFS`).
